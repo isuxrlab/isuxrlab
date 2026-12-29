@@ -31,7 +31,7 @@ Select a project to watch its demo.
     <td align="center" valign="top" width="20%"><a href="https://www.youtube.com/watch?v=45KcMgtJuss"><img src="https://images.weserv.nl/?url=care-labs.net/img/showcase/2.png&w=400&h=400&fit=cover&output=webp" width="100%" alt="3D Modeling in Orthodontics"></a><br><b><a href="https://www.youtube.com/watch?v=45KcMgtJuss">3D Modeling in Orthodontics</a></b><br><sub>Orthodontics, 3D</sub></td>
     <td align="center" valign="top" width="20%"><a href="https://www.youtube.com/watch?v=6NHXTwAUBk8"><img src="https://images.weserv.nl/?url=care-labs.net/img/showcase/3.png&w=400&h=400&fit=cover&output=webp" width="100%" alt="Detecting Pediatric Cardiac Anomalies"></a><br><b><a href="https://www.youtube.com/watch?v=6NHXTwAUBk8">Detecting Pediatric Cardiac Anomalies</a></b><br><sub>Cardiology, healthcare</sub></td>
     <td align="center" valign="top" width="20%"><a href="https://www.youtube.com/watch?v=CTr3ulM-zzc"><img src="https://images.weserv.nl/?url=care-labs.net/img/showcase/4.png&w=400&h=400&fit=cover&output=webp" width="100%" alt="VR Hospital with Heart Interaction"></a><br><b><a href="https://www.youtube.com/watch?v=CTr3ulM-zzc">VR Hospital with Heart Interaction</a></b><br><sub>VR, healthcare</sub></td>
-    <td align="center" valign="top" width="20%"><img src="https://images.weserv.nl/?url=care-labs.net/img/showcase/5.png&w=400&h=400&fit=cover&output=webp" width="100%" alt="VR with Haptic Gloves"><br><b>VR with Haptic Gloves</b><br><sub>VR, haptics</sub></td>
+    <td align="center" valign="top" width="20%"><a href="https://www.youtube.com/watch?v=hiWjJIEdJ6c"><img src="https://images.weserv.nl/?url=care-labs.net/img/showcase/5.png&w=400&h=400&fit=cover&output=webp" width="100%" alt="VR with Haptic Gloves"></a><br><b><a href="https://www.youtube.com/watch?v=hiWjJIEdJ6c">VR with Haptic Gloves</a></b><br><sub>VR, haptics</sub></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="20%"><a href="https://www.youtube.com/watch?v=Z5iGkS3CHrs"><img src="https://images.weserv.nl/?url=care-labs.net/img/showcase/6.png&w=400&h=400&fit=cover&output=webp" width="100%" alt="City Wind Analysis"></a><br><b><a href="https://www.youtube.com/watch?v=Z5iGkS3CHrs">City Wind Analysis</a></b><br><sub>ANSYS, wind</sub></td>
@@ -95,4 +95,4 @@ Our research has been supported by the Horizon Europe Programme, TÜBİTAK 1001 
 
 We welcome postdoctoral researchers and PhD, Master's and undergraduate students interested in Extended Reality, modeling, simulation or immersive technologies. **[Message us on LinkedIn](https://www.linkedin.com/company/isuxrlab/)** to get in touch.
 
-<p align="center"><sub>© 2025 Care Lab. All rights reserved.</sub></p>
+<p align="center"><sub>© 2026 CARE Labs. All rights reserved.</sub></p>
